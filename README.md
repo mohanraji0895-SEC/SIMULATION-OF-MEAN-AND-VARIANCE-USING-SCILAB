@@ -23,9 +23,25 @@ mean and variance of the computed function values.
  If any Error, correct it in code and execute again 
  Verify the generated results
 # CALCULATION 
+![Calculation 1](calculation-1.jpg)
+
+![Tabulation](tabulation.jpg)
+
+
+
 
 
 # TABULATION 
+![Tabulation](tabulation.jpg)
+
+# MODEL GRAPH
+![Model Graph](model-graph.jpg)
+
+
 
 
 # RESULT 
+
+
+
+![Result](result.jpg)
